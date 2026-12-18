@@ -1,96 +1,344 @@
 ---
-title: "Las combinaciones alternativas de prácticas de labranza y rotación de cultivos pueden favorecer la densidad de lombrices de tierra y la bioturbación."
-
-subtitle: "Trabajo realizado por: Briyid Maria Palacio Salgado
-
-  Facultad de ciencias básicas, Biología, Universidad del atlántico
-
-  DOI del artículo: 10.1016/j.apsoil.2022.104460
-
-  DOI de Dryad: 10.5061/dryad.3j9kd51m4"
-
-author: "Kaisa A. Torppa, Astrid R. Taylor."
-date: "2026-11-15"
-
+title: "Efecto de la labranza y la rotación de cultivos sobre la densidad total de lombrices de tierra"
+author: "Briyid María Palacio Salgado · C.C. 1001943344"
+date: "2026-12-17"
+lang: es
 format:
-  pdf:
+  html:
     toc: true
     number-sections: true
-
+    code-fold: true
+    self-contained: true
 bibliography: references.bib
-
-editor: visual
 ---
+```{css}
+/*| echo: false */
+p {
+  text-align: justify;
+}
+```
 
 # Introducción
 
-Las lombrices de tierra constituyen un componente fundamental de la fauna del suelo debido a su participación en diferentes procesos ecológicos que contribuyen al mantenimiento de su calidad y funcionamiento. Estos organismos son considerados ingenieros del ecosistema, ya que, mediante sus actividades de excavación, alimentación y producción de excrementos, modifican las propiedades físicas, químicas y biológicas del suelo. Entre sus principales funciones se encuentran la descomposición de la materia orgánica, el reciclaje de nutrientes, la formación de agregados y la modificación de la estructura del suelo, favoreciendo así procesos esenciales para el desarrollo de los ecosistemas terrestres [@blouin2013]
+Las lombrices de tierra constituyen un componente importante de la fauna del suelo debido a su participación en procesos ecológicos que contribuyen al mantenimiento de su calidad y funcionamiento. Estos organismos son considerados ingenieros del ecosistema, ya que mediante sus actividades de excavación, alimentación y producción de excrementos modifican las propiedades físicas, químicas y biológicas del suelo. Entre sus principales funciones se encuentran la descomposición de la materia orgánica, el reciclaje de nutrientes, la formación de agregados y la modificación de la estructura del suelo [@blouin2013].
 
-En los sistemas agrícolas, la presencia de lombrices de tierra adquiere especial importancia, puesto que sus actividades contribuyen a mejorar las condiciones del suelo y pueden favorecer la productividad de los cultivos. Una investigación de van Groenigen et al. (2014), basada en un metaanálisis, encontró que la presencia de lombrices en agroecosistemas se relacionó con un incremento promedio del 25 % en el rendimiento de los cultivos. Sin embargo, estas poblaciones pueden verse afectadas por diferentes prácticas agrícolas, especialmente aquellas relacionadas con la intensidad de la labranza, debido a que la alteración mecánica del suelo puede modificar sus hábitats, destruir sus galerías y afectar la disponibilidad de recursos alimenticios [@briones2017].
+En los sistemas agrícolas, las poblaciones de lombrices pueden verse afectadas por las prácticas de manejo del suelo, especialmente por la intensidad de la labranza y la diversidad de las rotaciones de cultivo. La labranza convencional genera una mayor perturbación mecánica del suelo, mientras que los sistemas de labranza reducida y ausencia de labranza pueden favorecer la conservación de su estructura y hábitat. Asimismo, la diversificación de los cultivos puede modificar la disponibilidad de recursos orgánicos y las condiciones ambientales que influyen en estos organismos ([@briones2017], [@torppa2022]).
 
-La intensidad de la labranza representa un factor determinante en la abundancia y composición de las comunidades de lombrices. Las prácticas convencionales, como el arado con vertedera, generan una mayor perturbación del suelo en comparación con los sistemas de labranza reducida o siembra directa. Estos cambios no afectan de la misma manera a todos los grupos ecológicos de lombrices, ya que las especies epigeas y anécicas suelen ser más sensibles a la perturbación mecánica, mientras que las endogeas presentan una tolerancia relativamente mayor. Por otra parte, la diversificación de la rotación de cultivos, especialmente mediante la incorporación de leguminosas, puede favorecer las poblaciones de estos organismos al mejorar la disponibilidad y calidad de los recursos orgánicos presentes en el suelo [@briones2017; [@torppa2022].
-
-Además de su influencia sobre la abundancia y composición de las comunidades, las lombrices desempeñan un papel importante en la bioturbación, proceso que hace referencia al desplazamiento y transformación del suelo como resultado de la actividad de los organismos que lo habitan. En el caso de las lombrices, este proceso ocurre principalmente mediante la excavación de galerías y el paso del suelo a través de su sistema digestivo, seguido de la expulsión de material en forma de excrementos. La bioturbación contribuye a modificar la estructura del suelo y favorece procesos como la aireación, la infiltración de agua y la distribución de nutrientes, por lo que constituye un indicador de la actividad funcional de estos organismos en los ecosistemas agrícolas [@torppa2022].
-
-En este contexto, [@torppa2022] desarrollaron una investigación en un experimento agrícola de larga duración en Suecia, con el propósito de evaluar cómo la intensidad de la labranza y la diversidad de la rotación de cultivos influyen sobre la densidad, composición de la comunidad y actividad funcional de las lombrices de tierra. Para ello, compararon tres sistemas de labranza (convencional, reducida y sin labranza) y dos tipos de rotación de cultivos (simple y diversificada), estimando también la bioturbación anual como una medida de la contribución de estos organismos al funcionamiento del suelo. Este estudio permite comprender la importancia de las prácticas de manejo agrícola sobre las comunidades de lombrices y aporta información relevante para el desarrollo de sistemas de producción más sostenibles.
+A partir de estos antecedentes, el presente proyecto analiza datos provenientes de una investigación agrícola realizada en Suecia, con el propósito de explorar la respuesta de las lombrices frente a diferentes prácticas de manejo del suelo. La pregunta de investigación es: **¿Cómo afecta la actividad de labranza y rotación de cultivo a la densidad total de lombrices de tierra?** Se plantea como hipótesis que la densidad total de lombrices será mayor en los sistemas de menor intensidad de labranza y en las rotaciones diversificadas, debido a las condiciones potencialmente favorables que estas prácticas pueden proporcionar para su establecimiento y desarrollo.
 
 # Materiales y métodos
 
-## Área de estudio y diseño experimental
+## Área de estudio y origen de los datos
 
-Los datos utilizados en este proyecto fueron obtenidos del repositorio científico **Dryad**, donde se encuentra disponible la base de datos asociada al estudio. La investigación original se desarrolló en el sitio experimental Säby, ubicado en Uppsala, al este de Suecia (59°49′58″ N, 17°42′19″ E). El experimento agrícola fue establecido en 2007 y los datos utilizados corresponden al muestreo realizado entre el 12 y el 14 de junio de 2017. El suelo del área se clasifica como Cambisol éutrico, con una textura compuesta por 23,3 % de arcilla, 52,2 % de limo y 24,5 % de arena [@arvidsson2010].
+Los datos utilizados en este proyecto fueron obtenidos del repositorio científico Dryad, donde se encuentra disponible la base de datos asociada al estudio de [@torppa2022], cuyo objetivo fue evaluar los efectos de la intensidad de labranza y la diversidad de rotación de cultivos sobre las comunidades de lombrices de tierra y su actividad funcional. El experimento se desarrolló en el sitio agrícola de Säby, ubicado en Uppsala, Suecia (59°49′58″ N, 17°42′19″ E). Los datos corresponden al muestreo realizado en junio de 2017, dentro de un experimento agrícola de larga duración establecido en 2007.
 
-El diseño experimental evaluó dos factores: la intensidad de labranza y la diversidad de la rotación de cultivos. La primera presentó tres tratamientos: labranza convencional, mediante arado de vertedera a 23 cm de profundidad; labranza reducida, utilizando cultivador a una profundidad de 10–12 cm; y ausencia de labranza, mediante siembra directa. Por su parte, las rotaciones de cultivos fueron simple, conformada por trigo y cebada, y diversificada, integrada por trigo, guisantes y colza.
+El diseño experimental contempló tres niveles de labranza: convencional (CT), reducida (RT) y ausencia de labranza (NT), así como dos tipos de rotación de cultivos: simple y diversa. Las seis combinaciones de tratamientos se distribuyeron en tres bloques experimentales. En las parcelas de rotación diversa se recolectaron cuatro muestras, mientras que en las parcelas de rotación simple se recolectaron dos. Cada muestra correspondió a una superficie de suelo de 30 × 30 cm y 20 cm de profundidad. Los datos fueron descargados de Dryad y organizados para su análisis en RStudio. Fecha de descarga: 11/12/2026.
 
-Se empleó un diseño de parcelas divididas (split plot), en el que las dos rotaciones de cultivos constituyeron los factores principales y los tratamientos de labranza los subfactores (Tabla 1).
+## Variables, limpieza y procesamiento
 
-**Tabla 1.** Combinaciones experimentales de los tratamientos de labranza y rotación de cultivos.
+Para el análisis se seleccionaron las variables de identificación de muestra (`ID`), réplica experimental (`Replicate`), número de muestra (`Sample`), rotación de cultivo (`Rotation`), intensidad de labranza (`Tillage`) y densidad de lombrices de los tres grupos ecológicos: epígeas, anécicas y endógeas. La densidad se expresa en individuos por metro cuadrado (ind/m²). La labranza y la rotación se trataron como variables categóricas, mientras que la densidad se consideró una variable cuantitativa.
 
-| Tratamiento | Tipo de labranza | Rotación |
-|:-----------:|:----------------:|:--------:|
-|      1      |   Convencional   |  Simple  |
-|      2      |   Convencional   | Diversa  |
-|      3      |     Reducida     |  Simple  |
-|      4      |     Reducida     | Diversa  |
-|      5      |   Sin labranza   |  Simple  |
-|      6      |   Sin labranza   | Diversa  |
+La base de datos se importó utilizando `read_delim()` de readr, especificando el delimitador y la configuración de los separadores numéricos del archivo. Posteriormente, las variables correspondientes a los grupos ecológicos se reorganizaron mediante `pivot_longer()` para facilitar los resúmenes descriptivos y la visualización. La densidad total por muestra se calculó mediante la suma de las densidades de los tres grupos ecológicos. Finalmente, se obtuvo la densidad promedio por parcela experimental y se calcularon resúmenes descriptivos. Los análisis y las figuras se desarrollaron mediante tidyverse y ggplot2. El código reproducible se presenta a continuación.
 
-Las seis combinaciones experimentales se distribuyeron en tres bloques de repetición, con parcelas de 9 × 21 m. Los residuos vegetales se dejaron en el terreno después de la cosecha y se incorporaron al suelo en los tratamientos de labranza convencional y reducida.
+### Código de análisis en R
 
-## Muestreo e identificación de lombrices
+```{r}
+#| label: preparacion-datos
+#| echo: true
+#| message: false
+#| warning: false
+#| results: hide
 
-El muestreo de lombrices se realizó mediante excavación y búsqueda manual. En cada parcela de la rotación diversificada se recolectaron cuatro muestras, mientras que en las parcelas de rotación simple se tomaron dos muestras debido a limitaciones de tiempo.
+library(readr)
+library(tidyverse)
+library(knitr)
 
-Para cada muestra se excavó un bloque de suelo de 30 × 30 cm y 20 cm de profundidad. El material extraído se examinó manualmente para recolectar las lombrices presentes. Posteriormente, se aplicaron 2,5 litros de una solución de isotiocianato de alilo (AITC), preparada con una concentración de 100 mg/L, con el propósito de estimular la salida de individuos ubicados a mayor profundidad [@zaborski2003]. Los organismos que emergieron fueron recolectados durante 30 minutos, lavados y conservados en etanol al 99 %.
+# Importar base de datos
+data_lombrices <- read_delim("lombrices_limpio_coma.csv",
+  delim = ";",
+  locale = locale(decimal_mark = ",", grouping_mark = "."),
+  escape_double = FALSE,
+  trim_ws = TRUE
+)
 
-En el laboratorio se registró el estado de desarrollo de los individuos y los ejemplares adultos, identificados por la presencia de clitelo , fueron determinados hasta el nivel de especie. También se registró la biomasa individual mediante pesaje. Esta se convirtió de peso fresco a peso seco, considerando un contenido de agua del 80 % [@grant1955].
+# Seleccionar variables y pasar a formato largo
+Orden_data <- data_lombrices |>
+  select(
+    ID, Replicate, Sample, Rotation, Tillage,
+    Epigeics_ind_m2, Anecics_ind_m2, Endogeics_ind_m2
+  ) |>
+  pivot_longer(
+    ends_with("ind_m2"),
+    names_to = "Tipo de lombriz",
+    values_to = "ind_m2",
+    names_pattern = "^(.*)_ind_m2$",
+    values_drop_na = TRUE
+  )
 
-Posteriormente, las lombrices fueron clasificadas en tres grupos ecológicos: epigeas, endogeas y anécicas [@bottinelli2020]. Los individuos juveniles se asignaron a estos grupos utilizando las proporciones de los grupos ecológicos identificados en los ejemplares adultos. Finalmente, las abundancias obtenidas se expresaron como densidad de individuos por metro cuadrado.
+# Verificar tipos de datos y resumen numérico
+glimpse(Orden_data)
+summary(Orden_data$ind_m2)
 
-La bioturbación se estimó a partir de la cantidad de suelo movilizado mediante la egestión de las lombrices, expresada en gramos de peso seco por metro cuadrado al año (g de peso seco/m²/año) [@taylor2018].
+# Resumen por tipo de lombriz
+resumen_tipo <- Orden_data |>
+  group_by(`Tipo de lombriz`) |>
+  summarise(
+    prom_ind = mean(ind_m2, na.rm = TRUE),
+    .groups = "drop"
+  )
 
-Para calcularla, los investigadores utilizaron las tasas diarias de egestión fecal de los diferentes grupos ecológicos, determinadas previamente en experimentos de laboratorio a 15 °C [@taylor2013]. Estas tasas se multiplicaron por la biomasa de cada grupo de lombrices presente en un metro cuadrado y posteriormente se sumaron para obtener la bioturbación total.
+# Resumen por rotación, labranza y tipo de lombriz
+resumen_tratamientos_tipo <- Orden_data |>
+  group_by(Rotation, Tillage, `Tipo de lombriz`) |>
+  summarise(
+    prom_ind = mean(ind_m2, na.rm = TRUE),
+    sd_ind = sd(ind_m2, na.rm = TRUE),
+    min_ind = min(ind_m2, na.rm = TRUE),
+    max_ind = max(ind_m2, na.rm = TRUE),
+    n = n(),
+    .groups = "drop"
+  )
 
-## Análisis estadístico
+# Densidad total por muestra
+densidad_muestra <- Orden_data |>
+  group_by(ID, Replicate, Sample, Rotation, Tillage) |>
+  summarise(
+    densidad_total = sum(ind_m2, na.rm = TRUE),
+    .groups = "drop"
+  )
 
-En el estudio original, los datos se analizaron en R mediante modelos lineales generalizados mixtos (GLMM, con factores aleatorios del diseño experimental) para evaluar la densidad de lombrices según la intensidad de labranza, la diversidad de rotación de cultivos y su interacción, además de PERMANOVA, NMDS y pruebas post hoc de Tukey para la composición de la comunidad. En el proyecto actual, los datos del estudio original se organizaron y exploraron gráfica y estadísticamente en RStudio, tratando la labranza y la rotación como variables categóricas, y la densidad de lombrices y la bioturbación como numéricas.
+# Densidad promedio por parcela experimental
+datos_total <- densidad_muestra |>
+  group_by(Replicate, Rotation, Tillage) |>
+  summarise(
+    media_total = mean(densidad_total, na.rm = TRUE),
+    sd = sd(densidad_total, na.rm = TRUE),
+    n = n(),
+    .groups = "drop"
+  )
+
+# Resumen para la gráfica de los seis tratamientos
+res_trat <- datos_total |>
+  group_by(Rotation, Tillage) |>
+  summarise(
+    media = mean(media_total, na.rm = TRUE),
+    sd = sd(media_total, na.rm = TRUE),
+    n = n(),
+    .groups = "drop"
+  )
+
+# Resumen de los grupos ecológicos en los seis tratamientos
+res_tipos_6trat <- Orden_data |>
+  mutate(
+    Rotation = factor(Rotation, levels = c("diverse", "simple")),
+    Tillage = factor(Tillage, levels = c("NT", "CT", "RT")),
+    `Tipo de lombriz` = factor(
+      `Tipo de lombriz`,
+      levels = c("Epigeics", "Anecics", "Endogeics")
+    )
+  ) |>
+  group_by(Rotation, Tillage, `Tipo de lombriz`) |>
+  summarise(
+    media = mean(ind_m2, na.rm = TRUE),
+    sd = sd(ind_m2, na.rm = TRUE),
+    .groups = "drop"
+  )
+```
 
 # Resultados
 
-A partir de los datos obtenidos del estudio de Torppa y Taylor (2022), se realizaron dos representaciones gráficas para analizar la respuesta de las lombrices de tierra frente a diferentes intensidades de labranza y tipos de rotación de cultivos. Se evaluaron la densidad total de lombrices y la bioturbación anual del suelo, considerando los promedios de las parcelas para cada combinación de tratamientos.
+## Estadística descriptiva
 
-![](images/clipboard-1759375482.png)
+Se calcularon estadísticas descriptivas de la densidad total de lombrices para las diferentes combinaciones de rotación de cultivos y labranza. Estas medidas permiten caracterizar los valores observados y comparar la densidad entre los tratamientos experimentales. La tabla presenta el número de observaciones, la media, la mediana y la desviación estándar.
 
-**Figura 1.** Densidad total de lombrices de tierra según la intensidad de labranza y la rotación de cultivos.
+```{r}
+#| label: tabla-resumen
 
-La densidad total de lombrices presentó variaciones entre los tratamientos de labranza y rotación de cultivos. En general, la rotación diversa mostró mayores densidades que la rotación simple, especialmente bajo labranza reducida y ausencia de labranza. El valor más alto se registró en la combinación de rotación diversa y ausencia de labranza (124,07 individuos/m²), mientras que los valores más bajos se observaron en la rotación simple bajo labranza convencional y reducida (44,44 individuos/m² en ambos casos). Estos resultados muestran una tendencia hacia mayores densidades de lombrices en los sistemas con rotación diversa y menor intensidad de labranza (Figura 1).
+datos_total |>
+  group_by(Rotation, Tillage) |>
+  summarise(
+    n = n(),
+    media = mean(media_total, na.rm = TRUE),
+    mediana = median(media_total, na.rm = TRUE),
+    DE = sd(media_total, na.rm = TRUE),
+    .groups = "drop"
+  ) |>
+  kable(
+    digits = 2,
+    col.names = c(
+      "Rotación",
+      "Labranza",
+      "n",
+      "Media (ind/m²)",
+      "Mediana (ind/m²)",
+      "DE"
+    ),
+    caption = "Estadística descriptiva de la densidad total de lombrices según la rotación de cultivos y el tipo de labranza."
+  )
+```
 
-![**Figura 2.** Bioturbación anual de las lombrices de tierra según la intensidad de labranza y la rotación de cultivos.](images/clipboard-3287609106.png)
+## Densidad total según la intensidad de labranza
 
-La bioturbación anual presentó diferencias entre las combinaciones de labranza y rotación de cultivos. Bajo labranza convencional y reducida, la rotación simple registró mayores valores de bioturbación que la rotación diversa, con promedios de 409,73 y 306,58 g/m²/año, respectivamente. Por el contrario, bajo ausencia de labranza, la rotación diversa presentó una mayor bioturbación (353,26 g/m²/año) en comparación con la rotación simple (260,58 g/m²/año). El menor valor se observó en la rotación diversa bajo labranza reducida (218,19 g/m²/año) (Figura 2).
+La densidad total de lombrices se representó en función de los tres niveles de labranza. El diagrama de caja permite observar la mediana, la dispersión y posibles valores extremos de la densidad registrada en cada nivel de labranza.
 
-# Conclusión
+```{r}
+#| label: fig-labranza
+#| fig-cap: "Distribución de la densidad total de lombrices según la intensidad de labranza. CT: convencional; RT: reducida; NT: sin labranza."
+#| fig-alt: "Diagrama de caja que compara la densidad total de lombrices entre los tres niveles de labranza."
 
-Los resultados muestran que la intensidad de la labranza y la diversidad de la rotación de cultivos influyen en la densidad y la actividad funcional de las lombrices de tierra. En general, la rotación diversa presentó mayores densidades de lombrices, especialmente bajo labranza reducida y ausencia de labranza, lo que sugiere que las prácticas agrícolas que generan menor perturbación del suelo pueden favorecer sus poblaciones. Sin embargo, la bioturbación no presentó el mismo comportamiento, ya que sus valores variaron según la combinación de tratamientos. Esto indica que una mayor densidad de lombrices no necesariamente representa una mayor actividad de bioturbación. En conjunto, se destaca la importancia de considerar tanto la abundancia como la función ecológica de estos organismos al evaluar los efectos de las prácticas de manejo agrícola sobre la calidad y el funcionamiento del suelo.
+ggplot(datos_total) +
+  aes(x = Tillage, y = media_total, fill = Tillage) +
+  geom_boxplot(alpha = 0.75, show.legend = FALSE) +
+  labs(
+    title = "Densidad total de lombrices según la labranza",
+    x = "Tipo de labranza",
+    y = "Densidad total promedio (ind/m²)"
+  ) +
+  theme_classic()
+```
 
-# Referencias
+Para evaluar si la densidad total presentó diferencias entre los tres niveles de labranza, se aplicó un análisis de varianza (ANOVA), incorporando la réplica experimental como factor de bloque. Posteriormente, se realizó la prueba de Tukey para explorar comparaciones entre los niveles de labranza.
+
+```{r}
+#| label: prueba-labranza
+
+anova_tillage <- aov(
+  media_total ~ Tillage + factor(Replicate),
+  data = datos_total
+)
+
+summary(anova_tillage)
+TukeyHSD(anova_tillage, "Tillage")
+```
+
+## Densidad total según la rotación de cultivos
+
+Se comparó la densidad total de lombrices entre los dos tipos de rotación de cultivos: simple y diversa. Al igual que en la comparación por labranza, se utiliza un diagrama de caja para mostrar la mediana, la dispersión y los valores observados en cada grupo.
+
+```{r}
+#| label: fig-rotacion
+#| fig-cap: "Distribución de la densidad total de lombrices según el tipo de rotación de cultivos."
+#| fig-alt: "Diagrama de caja que compara la densidad total de lombrices entre rotación simple y diversa."
+
+ggplot(datos_total) +
+  aes(x = Rotation, y = media_total, fill = Rotation) +
+  geom_boxplot(alpha = 0.75, show.legend = FALSE) +
+  labs(
+    title = "Densidad total de lombrices según la rotación",
+    x = "Rotación de cultivo",
+    y = "Densidad total promedio (ind/m²)"
+  ) +
+  theme_classic()
+```
+
+Para comparar la densidad total entre las dos modalidades de rotación se aplicó una prueba t de Student.
+
+```{r}
+#| label: prueba-rotacion
+
+t.test(media_total ~ Rotation, data = datos_total)
+```
+
+## Densidad total según la combinación de labranza y rotación
+
+La densidad total se examinó considerando simultáneamente los dos factores experimentales, obteniendo seis combinaciones de tratamientos. La gráfica permite comparar la densidad promedio entre los niveles de labranza y distinguir los dos tipos de rotación.
+
+```{r}
+#| label: fig-tratamientos
+#| fig-cap: "Densidad total promedio de lombrices según las seis combinaciones de labranza y rotación de cultivos."
+#| fig-alt: "Gráfica de barras agrupadas que compara la densidad total promedio entre rotación simple y diversa para cada nivel de labranza."
+
+ggplot(res_trat) +
+  aes(x = Tillage, y = media, fill = Rotation) +
+  geom_col(
+    position = position_dodge(width = 0.8),
+    width = 0.7
+  ) +
+  geom_errorbar(
+    aes(ymin = pmax(media - sd, 0), ymax = media + sd),
+    position = position_dodge(width = 0.8),
+    width = 0.2
+  ) +
+  labs(
+    title = "Densidad total según rotación y labranza",
+    x = "Tipo de labranza",
+    y = "Densidad total promedio (ind/m²)",
+    fill = "Rotación"
+  ) +
+  theme_classic()
+```
+
+Para evaluar los efectos de la rotación, la labranza y la interacción entre ambos factores, se realizó un ANOVA factorial incorporando la réplica experimental como bloque. Se incluyeron comparaciones de Tukey para los términos especificados en el modelo.
+
+```{r}
+#| label: prueba-interaccion
+
+anova_rot_till <- aov(
+  media_total ~ Rotation * Tillage + factor(Replicate),
+  data = datos_total
+)
+
+summary(anova_rot_till)
+TukeyHSD(
+  anova_rot_till,
+  c("Rotation", "Tillage", "Rotation:Tillage")
+)
+```
+
+## Densidad por grupo ecológico
+
+Como análisis complementario, se exploró la contribución de los grupos ecológicos de lombrices en las seis combinaciones de tratamientos. Esta representación permite comparar las densidades promedio de epígeas, anécicas y endógeas y observar posibles variaciones en la composición de la comunidad. Esta figura complementa los análisis de densidad total, pero no sustituye las comparaciones principales de labranza y rotación.
+
+```{r}
+#| label: fig-grupos
+#| fig-cap: "Densidad promedio de los grupos ecológicos de lombrices según la rotación de cultivos y la intensidad de labranza."
+#| fig-alt: "Gráficas por paneles que comparan la densidad promedio de epígeas, anécicas y endógeas en los seis tratamientos."
+
+ggplot(res_tipos_6trat) +
+  aes(x = `Tipo de lombriz`, y = media, fill = `Tipo de lombriz`) +
+  geom_col(show.legend = FALSE, width = 0.65) +
+  geom_errorbar(
+    aes(ymin = pmax(media - sd, 0), ymax = media + sd),
+    width = 0.2
+  ) +
+  facet_grid(Rotation ~ Tillage) +
+  labs(
+    title = "Densidad por grupo ecológico según los tratamientos",
+    x = "Tipo de lombriz",
+    y = "Densidad promedio (ind/m²)"
+  ) +
+  theme_bw() +
+  theme(
+    axis.text.x = element_text(angle = 25, hjust = 1)
+  )
+```
+
+# Discusión
+
+Los resultados muestran que la densidad total de lombrices de tierra varió entre los diferentes sistemas de manejo agrícola evaluados. Estas variaciones pueden relacionarse con los cambios que producen la labranza y la rotación de cultivos en las condiciones físicas y biológicas del suelo, especialmente en la disponibilidad de alimento, la estructura y los espacios de refugio para estos organismos.
+
+En cuanto a la intensidad de labranza, la Figura 1 muestra una mayor densidad de lombrices en el tratamiento sin labranza (NT), mientras que la labranza convencional (CT) presentó valores inferiores. Esto podría deberse a que una menor perturbación mecánica favorece la conservación del hábitat de las lombrices. Sin embargo, el ANOVA inicial no encontró diferencias estadísticamente significativas entre los tratamientos (p = 0,0667), aunque la comparación entre NT y CT estuvo próxima al nivel de significancia.
+
+Respecto a la rotación de cultivos, la Figura 2 muestra que las parcelas con rotación diversa presentaron una densidad promedio superior (103,40 ind/m²) a las de rotación simple (66,67 ind/m²). Esta tendencia podría relacionarse con una mayor diversidad de residuos vegetales y recursos orgánicos disponibles. No obstante, la prueba t de Welch no detectó diferencias significativas entre ambos tipos de rotación (p = 0,09078).
+
+Al analizar conjuntamente los factores, la Figura 3 muestra que la combinación de rotación diversa y ausencia de labranza presentó la mayor densidad promedio (124,07 ind/m²). El ANOVA factorial identificó efectos significativos de la rotación (p = 0,0478) y de la labranza (p = 0,0434). Las comparaciones de Tukey señalaron mayores densidades en la rotación diversa frente a la simple y en el tratamiento sin labranza frente a la labranza convencional. Sin embargo, la interacción entre ambos factores no fue significativa (p = 0,4370), por lo que no se encontró evidencia de que el efecto de un factor dependiera del otro.
+
+Por otra parte, la Figura 4 muestra que las lombrices endógeas presentaron las mayores densidades en la mayoría de los tratamientos, seguidas por las anécicas, mientras que las epígeas registraron valores menores. Esto evidencia que los grupos ecológicos contribuyeron de manera diferente a la densidad total; sin embargo, esta comparación fue descriptiva y no se realizaron pruebas estadísticas específicas para estos grupos.
+
+En relación con la hipótesis planteada, los resultados ofrecen un apoyo parcial, ya que el modelo factorial mostró mayores densidades asociadas con la rotación diversa y la ausencia de labranza. Sin embargo, las pruebas iniciales no detectaron diferencias significativas y tampoco se encontró una interacción entre los factores. Por ello, aunque las tendencias observadas coinciden con lo esperado, deben interpretarse con cautela.
+
+Entre las limitaciones del estudio se encuentran el uso de datos de un único sitio agrícola y de un solo periodo de muestreo, así como el número reducido de réplicas. Además, no se incorporaron variables como la humedad, la temperatura, la textura y el contenido de materia orgánica del suelo, que también pueden influir en las poblaciones de lombrices. Para futuras investigaciones sería conveniente realizar muestreos en diferentes épocas del año, incluir más réplicas y evaluar las propiedades del suelo, así como las respuestas de cada grupo ecológico por separado.
+
+# Conclusiones
+
+El análisis permitió identificar que la intensidad de labranza y la rotación de cultivos influyen en la densidad total de lombrices de tierra en el sistema agrícola estudiado. La mayor densidad se registró en los tratamientos sin labranza y con rotación diversa, lo que resalta la importancia de implementar prácticas agrícolas que reduzcan la perturbación del suelo y favorezcan la disponibilidad de recursos para estos organismos. Estos resultados destacan el papel de las lombrices como indicadores del funcionamiento y la calidad del suelo, aportando conocimientos que pueden orientar futuras investigaciones sobre el manejo sostenible de los suelos y la conservación de la biodiversidad edáfica
+
+
+# Información del entorno de análisis
+
+```{r}
+#| label: info-entorno
+#| results: markup
+
+sessionInfo()
+```
